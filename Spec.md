@@ -24,9 +24,11 @@ The entire National Dex is then at his very large fingertips. Since he was looki
 He taps on Swirlix's card, then on the the its image to see it in glorious fullscreen. He had found his Nirvana.
 He then brought out his favorite colors and brushes, and got to work.
 
-## Non-goals
-I want the focus to be on Pokemon, their moves and their types. Items, locations, berries and eggs can be considered for a future release.
-
+## Non-goals (maybe future goals)
+No berries, items, etc. I want the focus to be on Pokemon, their moves and their types. Items, locations, berries and eggs can be considered for a future release.
+No Localization, everything in V1 will be in English. Should be a goal in the future though. *No Onigiri for you.*
+Selection of multiple goals.
+Pokemon will not link to their forms or evolutions.
 
 ## Pages
 
@@ -39,35 +41,42 @@ Should have a search bar, buttons for all the main functions.
 > Should search bar be for all possible types (Pokémon, moves, etc..)? This would be pretty complex. Might start with Pokemon Only.
 
 ### Pokémon List
-A scrollable list of Pokémon.
+A scrollable list of less-detailed Pokémon Cards. Uses infinite downward scrolling.
+Show a skeleton for each Pokemon before its loaded.
+Display:
+- Pokedex Nr.
+- Name
+- Types 
+> Try icons ![ground](https://cdn.bulbagarden.net/upload/2/27/Ground_icon_SwSh.png)
 
 ### Pokemon Details
-A single pokemon info
-Show
-- Pokedex Nr
-- Name (localized?)
-- Types
-- Stats?
-- Image
-- Sprite
+A full detail page for a single Pokemon. Displayed above other content.
+**Render Details**
+Show a high res picture of the Pokemon, which can be interacted with to see it in fullscreen. Show copyright info here.
 
-Image would be the high quality render
-***Images must be considered further***
+Also display:
+- National Pokedex Nr., as #NNN
+- Name, in Titlecase
+- Types
+- Stats, Atk, Def, Sp. Atk, etc.
+- Vulnerable to (2x damage) moves
+- Resistant to (1/4x damage) moves
+- Immune to (0x damage) moves
+
+**Events**
+
+Dismiss when swiped or with navigate back event.
 
 ### Move list
 
 ### Move Details
-- TM / HM
-
-### Type Page?
-Info about a single type. 
-> **Unsure about this one**
-- Super effective against
-- Not very effective against
-- Useless against
-- Immune to
+- Learned from (TM,HM, level, etc.)
+- Super effective against Types
+- Not very effective against Types
+- Useless against Types
 
 ### Type Effectiveness
-Select a pokemon type (primary!, secondary)
-Show a list similar to type page about effectiveness 
+Select a Pokémon type (primary!, secondary)
 > *is it really necessary then?*
+
+## Backend
