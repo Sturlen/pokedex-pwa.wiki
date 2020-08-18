@@ -39,6 +39,8 @@ The bottom navigation will let you go between all the main categories, which for
 ### Pokémon List
 A scrollable list of less-detailed Pokémon Cards. Uses infinite downward scrolling.
 Show a skeleton for each Pokemon before its loaded.
+Tapping a card will display the detail page for that pokemon.
+
 Display:
 - Pokedex Nr.
 - Name
