@@ -32,13 +32,9 @@ Pokemon will not link to their forms or evolutions.
 
 ## Pages
 
-### Main page
-Shown on load. Will help you get to the right page for your needs. Also where you return to.
-Should have a search bar, buttons for all the main functions.
-
-> **Open issue**
->
-> Should search bar be for all possible types (Pokémon, moves, etc..)? This would be pretty complex. Might start with Pokemon Only.
+### Main view
+When users open the app for the first time, they will see an App Bar on the top, a Bottom Navigation on the bottom and some content in the middle.
+The bottom navigation will let you go between all the main categories, which for now is Pokémon and Moves.
 
 ### Pokémon List
 A scrollable list of less-detailed Pokémon Cards. Uses infinite downward scrolling.
@@ -75,8 +71,21 @@ Dismiss when swiped or with navigate back event.
 - Not very effective against Types
 - Useless against Types
 
-### Type Effectiveness
+### Type Effectiveness (v2)
 Select a Pokémon type (primary!, secondary)
 > *is it really necessary then?*
 
-## Backend
+## Backend requirements
+### Hosting
+
+Will use Heroku, as it is in my price range, has good support and I am familiar with it. Could probably run on a toaster, so I don't see it becoming very expensive.
+
+### Backend API
+GrapQL seems like the easiest alternative. Good schema with types and support for autocomplete and other tooling. I find it and would like to try it properly.
+
+### Web Server
+Use NodeJS and Express. It's what I am used to, and it easily supports GraphQL.
+
+### Data Storage
+Right now we are fetching the data from someone else's server. This is not very reliable and their API is poorly suited for this app.
+For now this will work, but a database should be considered.
