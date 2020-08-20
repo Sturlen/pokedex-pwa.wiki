@@ -27,7 +27,7 @@ He then brought out his favorite colors and brushes, and got to work.
 ## Non-goals (maybe future goals)
 No berries, items, etc. I want the focus to be on Pokemon, their moves and their types. Items, locations, berries and eggs can be considered for a future release.
 No Localization, everything in V1 will be in English. Should be a goal in the future though. *No Onigiri for you.*
-Selection of multiple goals.
+Selection of multiple Pokémon.
 Pokemon will not link to their forms or evolutions.
 
 ## Pages
@@ -35,11 +35,13 @@ Pokemon will not link to their forms or evolutions.
 ### Main view
 When users open the app for the first time, they will see an App Bar on the top, a Bottom Navigation on the bottom and some content in the middle.
 The bottom navigation will let you go between all the main categories, which for now is Pokémon and Moves.
+Clicking on a navigation button will transition the page with a fade.
+Navigation will change the pathname, and push it to the 
 
 ### Pokémon List
 A scrollable list of less-detailed Pokémon Cards. Uses infinite downward scrolling.
 Show a skeleton for each Pokemon before its loaded.
-Tapping a card will display the detail page for that pokemon.
+Tapping a card will display the detail page for that Pokémon.
 
 Display:
 - Pokedex Nr.
